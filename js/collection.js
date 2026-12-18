@@ -13,7 +13,7 @@
 
   /* 类别 ID → 中文标签（与 device.js 的类别模板一致） */
   var CATEGORY_LABELS = {
-    cpu: '微处理器',
+    cpu: '微处理器/微控制器',
     computer: '计算机/服务器',
     board: '开发板/单板机',
     industrial: '工业控制设备',

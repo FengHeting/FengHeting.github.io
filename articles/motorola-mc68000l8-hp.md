@@ -30,7 +30,7 @@ condition: 9 成新
 status: 
 images: 01.jpg
 captions: 正面图
-notes: HP 定制（OEM）版本，HP 物料号 1820-2505，对应 Motorola MC68000L8（8 MHz）；丝印日期码 7844，推测为 1987 年第 44 周。
+notes: 
 
 ---
 

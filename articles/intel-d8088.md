@@ -26,11 +26,11 @@ registers: AX、BX、CX、DX、SP、BP、SI、DI、CS、DS、SS、ES、IP、FLAG
 voltage: +5 V
 power: 最大约 1.7 W
 temperature: 0～70 °C（商用级）
-condition: 7 成新
+condition: 8 成新
 status: 
 images: 01.jpg
 captions: 正面图
-notes: 陶瓷封装表面可见裂纹，丝印有磨损。
+notes: 
 
 ---
 

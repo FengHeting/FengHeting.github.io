@@ -17,6 +17,7 @@ interfaces_state: 状态
 voltage: 工作电压
 voltage_state: 状态
 status: 当前状态（用于卡片标识，如：在藏、已出售；含「已出售」的藏品会出现在「已出售」筛选中）
+notes: 仅在需要特别说明时填写（如物品暂时丢失、失传、已出售等），无要点则留空
 images: 01.jpg, 02.jpg（图片文件名，放 assets/img/设备目录/ 下，第一个为主图）
 captions: 图片说明（与 images 一一对应）
 ---
@@ -38,7 +39,7 @@ captions: 图片说明（与 images 一一对应）
 
 | category | 类别 | 详细技术参数项 |
 |---|---|---|
-| `cpu` | 微处理器 | chip 主要芯片 / arch 处理器架构 / instruction 指令集 / clock 主频 / fpu 协处理器·浮点单元 / cache 缓存 / transistor 晶体管数量 / process 制程 / package 封装 / pins 引脚数 / data_bus 数据总线 / addr_bus 地址总线 / max_memory 最大寻址 / registers 寄存器 / voltage 工作电压 / power 功耗 / temperature 工作温度 / condition 品相 |
+| `cpu` | 微处理器/微控制器 | chip 主要芯片 / arch 处理器架构 / instruction 指令集 / clock 主频 / fpu 协处理器·浮点单元 / cache 缓存 / transistor 晶体管数量 / process 制程 / package 封装 / pins 引脚数 / data_bus 数据总线 / addr_bus 地址总线 / max_memory 最大寻址 / registers 寄存器 / voltage 工作电压 / power 功耗 / temperature 工作温度 / condition 品相 |
 | `computer` | 计算机 / 服务器 | chip 主要芯片 / chipset 芯片组 / arch 处理器架构 / clock 主频 / core 核心·线程 / ram 内存 / ram_type 内存类型 / storage 存储 / gpu 显示核心 / os 操作系统 / display_out 显示输出 / audio 音频 / network 网络通信 / interfaces 接口 / expansion_slot 扩展插槽 / power_in 电源输入 / voltage 工作电压 / power 功耗 / dimensions 尺寸 / weight 重量 / temperature 工作温度 / condition 品相 |
 | `board` | 开发板 / 单板机 | chip 主要芯片 / arch 处理器架构 / clock 主频 / ram 内存 / storage 存储 / os 操作系统 / debug 调试接口 / display_out 显示输出 / audio 音频 / network 网络通信 / wireless 无线通信 / interfaces 接口 / gpio GPIO / expansion_pin 扩展排针 / power_in 电源输入 / voltage 工作电压 / power 功耗 / dimensions 尺寸 / weight 重量 / temperature 工作温度 / condition 品相 |
 | `industrial` | 工业控制设备 | chip 主要芯片 / arch 处理器架构 / clock 主频 / ram 内存 / storage 存储 / os 操作系统 / display_out 显示输出 / audio 音频 / network 网络通信 / wireless 无线通信 / interfaces 接口 / io 数字 I/O / power_in 电源输入 / voltage 工作电压 / power 功耗 / temperature 工作温度 / protection 防护等级 / watchdog 看门狗 / dimensions 尺寸 / weight 重量 / condition 品相 |

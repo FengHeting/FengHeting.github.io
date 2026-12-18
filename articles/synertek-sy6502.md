@@ -30,7 +30,7 @@ condition: 9 成新
 status: 
 images: 01.jpg
 captions: 正面图
-notes: 丝印日期码 1920（可解读为 2019 年第 20 周）；Synertek 早在 1980 年代已停止运营，此片的实际生产来源尚待确认。
+notes: 
 
 ---
 

@@ -21,5 +21,12 @@
   "xf-1098k",
   "intel-d8088",
   "synertek-sy6502",
-  "motorola-mc68000l8-hp"
+  "motorola-mc68000l8-hp",
+  "zilog-z84c0006pec",
+  "wdc-w65c02s8p-14",
+  "philips-p87c51ubpn",
+  "atmel-at80f51",
+  "stc-89c52rc",
+  "parallax-p8x32a-d40",
+  "atmel-at89c52"
 ]
