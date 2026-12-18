@@ -16,7 +16,7 @@ interfaces: 接口
 interfaces_state: 状态
 voltage: 工作电压
 voltage_state: 状态
-status: 当前状态（用于首页卡片标识，如：在藏）
+status: 当前状态（用于卡片标识，如：在藏、已出售；含「已出售」的藏品会出现在「已出售」筛选中）
 images: 01.jpg, 02.jpg（图片文件名，放 assets/img/设备目录/ 下，第一个为主图）
 captions: 图片说明（与 images 一一对应）
 ---

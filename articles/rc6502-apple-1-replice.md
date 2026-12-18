@@ -30,8 +30,8 @@ weight: 0.3 kg
 temperature: 
 condition: 9 成新
 status: 
-images: 05.jpg, 01.jpg, 02.jpg, 03.jpg, 04.jpg, 06.jpg
-captions: 系统板图, 工作时图, 整体图, 调试终端板图, 扩展板图, 终端板图
+images: 05.jpg, 02.jpg, 03.jpg, 04.jpg, 06.jpg, 07.jpg, 08.jpg, 09.jpg
+captions: 系统板图, 整体图, 调试终端板图, 总线板图, 终端板图, 软驱板图, 前装机图, 后装机图
 notes: 此为 DIY 自制设备，生产商、生产年份、产地、序列号等信息均不适用。
 
 ---

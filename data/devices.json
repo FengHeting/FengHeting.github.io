@@ -18,5 +18,8 @@
   "rockwell-r65c02p2",
   "sharp-el-531",
   "starfive-visionfive-2-lite",
-  "xf-1098k"
+  "xf-1098k",
+  "intel-d8088",
+  "synertek-sy6502",
+  "motorola-mc68000l8-hp"
 ]

@@ -2,7 +2,7 @@
    MicroFish Archive - 全部藏品页脚本（纯前端动态渲染）
    ------------------------------------------------------------
    fetch data/devices.json + articles/<slug>.md，
-   渲染设备卡片并支持按设备大类（category）筛选。
+   渲染设备卡片并支持按设备大类（category）及「已出售」状态筛选。
    ============================================================ */
 
 (function () {
@@ -24,6 +24,14 @@
     storage: '存储介质',
     generic: '其他硬件'
   };
+
+  /* 特殊筛选：status 含「已出售」的藏品（独立于设备大类 category） */
+  var SOLD_FILTER = 'sold';
+  var SOLD_LABEL = '已出售';
+
+  function isSold(d) {
+    return (d.status || '').indexOf(SOLD_LABEL) !== -1;
+  }
 
   var currentFilter = 'all';
   var allDevices = [];
@@ -56,6 +64,14 @@
         '" href="javascript:void(0)" data-filter="' + cat + '">' + CATEGORY_LABELS[cat] +
         ' <span class="filter-n">' + counts[cat] + '</span></a>';
     });
+
+    /* 「已出售」类别：按 status 判断，不影响设备原本的大类归属 */
+    var soldCount = allDevices.filter(isSold).length;
+    if (soldCount) {
+      html += '<a class="filter-btn' + (currentFilter === SOLD_FILTER ? ' filter-on' : '') +
+        '" href="javascript:void(0)" data-filter="' + SOLD_FILTER + '">' + SOLD_LABEL +
+        ' <span class="filter-n">' + soldCount + '</span></a>';
+    }
     bar.innerHTML = html;
 
     bar.querySelectorAll('.filter-btn').forEach(function (btn) {
@@ -82,7 +98,9 @@
 
     var list = currentFilter === 'all'
       ? allDevices
-      : allDevices.filter(function (d) { return d.category === currentFilter; });
+      : currentFilter === SOLD_FILTER
+        ? allDevices.filter(isSold)
+        : allDevices.filter(function (d) { return d.category === currentFilter; });
 
     if (!list.length) {
       grid.innerHTML = '<p style="text-align:center;color:#666666;">该类别暂无藏品。</p>';
